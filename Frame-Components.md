@@ -1,4 +1,4 @@
-There are some components in MXIV, but the main ones are the ones that directly interface with the user as tab frames. Tab frame components are types of tabs MXIV can have, each having a purpose and a set of actions that can be discovered, invoked and accelerated through the [CLI](../The-CLI).
+There are some components in MXIV, but the main ones are the ones that directly interface with the user as tab frames. Tab frame components are types of tabs MXIV can have, each having a purpose and a set of actions that can be discovered, invoked and accelerated through the [CLI](The-CLI).
 
 <br>
 
