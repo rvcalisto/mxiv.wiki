@@ -23,6 +23,6 @@ It also provides actions for opening files, directories, changing the view facto
 ## 📚 Library
 ![image](https://github.com/rvcalisto/mxiv/assets/16952101/49ccb35f-062f-43c6-ba85-63a8528d95df)
 
-The Library frame component keeps a collection of directories or archives that contain supported media files within. It serves as a way to quickly access, search and open galleries often accessed.
+The Library frame component keeps a collection of directories and archives <sup>(with 7z)</sup>  that contain supported media files within. It serves as a way to quickly access, search and open galleries often accessed.
 
 <br>
