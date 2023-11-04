@@ -6,6 +6,7 @@ For exploring directories like these, the concern is simply to display a large r
 
 [**MXIV**](#mxiv) tries to achieve that.
 
+<br>
 
 ## MXIV
 
@@ -13,6 +14,7 @@ MXIV offers a simple display for media with some additional, often desired featu
 
 Parallel to that, MXIV also provides a file explorer, playlist, tabs and such features to aid navigation and visualization of filesystem galleries.
 
+<br>
 
 [4]: https://www.electronjs.org
 [5]: https://github.com/derf/feh
