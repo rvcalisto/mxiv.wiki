@@ -1,4 +1,4 @@
-## The problem
+## 🤔 The problem
 
 There are great, effective and efficient software out there for viewing media, carefully crafted to display either images, videos, or play audio very well. But when the concern is exploring directories with multiple media types, then we often need to switch programs, as they are made with a specialized set of needs is mind.
 
@@ -8,7 +8,7 @@ For exploring directories like these, the concern is simply to display a large r
 
 <br>
 
-## MXIV
+## 💡 MXIV
 
 MXIV offers a simple display for media with some additional, often desired features. Most of the interaction between user and application is done through keyboard accelerators, inspired by programs like [**FEH**][5] and [**MPV**][6], that rely on shortcuts and config files over buttons and menus disputing space with the content, which is given uncompromised emphasis.
 
