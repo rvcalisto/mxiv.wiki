@@ -1,4 +1,11 @@
-## MXIV
+<!-- header -->
+<div>
+  <img align="left" src="https://raw.githubusercontent.com/rvcalisto/mxiv/refs/heads/master/src/icons/mxiv.png" height="64">
+  <h3><strong>MXIV</strong>
+  </h3><p>Media Explorer & Interactive Viewer</p>
+</div>
+
+<br>
 
 **MXIV** is an [**`Electron`**][1] application developed to navigate, display and interact with a wide range of image, audio and video formats in a self-contained, interchangeable manner. It's purpose is to aid media visualization in heterogeneous galleries without the need of switching applications or opening file dialogs.
 
