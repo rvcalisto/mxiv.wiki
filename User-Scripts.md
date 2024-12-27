@@ -30,7 +30,7 @@ Copy the current file to the clipboard as a .png, then notify the user, on Linux
 
 ## Accelerating user scripts
 
-Like any other action, `runScript` can also be keyboard accelerated by prefixing `accel set <component> ...` to it. 
+Like any other action, `runScript` can also be keyboard accelerated with `accel set`. 
 
 ### Examples
 
